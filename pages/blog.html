@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Journal — MAISON Design Studio</title>
+<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="../css/blog.css">
+</head>
+<body>
+<div id="loader"><div class="loader-inner"><div class="loader-logo">Maison</div><div class="loader-bar-wrap"><div class="loader-bar" id="loaderBar"></div></div><div class="loader-num" id="loaderNum">0%</div></div></div>
+<div id="cursor"></div><div id="cursor-ring"></div>
+<div class="mobile-nav" id="mobileNav"></div>
+<header id="mainHeader"></header>
+
+<div class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1992')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <p class="page-hero-eyebrow">Ideas & Inspiration</p>
+    <h1 class="page-hero-title">
+      <span class="line"><span>The Maison</span></span>
+      <span class="line"><span><em>Journal</em></span></span>
+    </h1>
+  </div>
+</div>
+
+<div class="marquee-strip"><div class="marquee-inner" id="marqueeInner"></div></div>
+
+<!-- FEATURED POST -->
+<section class="blog-featured">
+  <a href="#" class="bf-link">
+    <div class="bf-img reveal-scale">
+      <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1400" alt="Featured Post" loading="lazy">
+      <div class="bf-badge">Featured Story</div>
+    </div>
+    <div class="bf-content reveal-right">
+      <div class="bf-meta">
+        <span class="bf-cat">Design Philosophy</span>
+        <span class="bf-sep">·</span>
+        <span class="bf-date">March 12, 2025</span>
+        <span class="bf-sep">·</span>
+        <span class="bf-read">8 min read</span>
+      </div>
+      <h2 class="bf-title">Why the Most Luxurious Homes Feel<br>Effortlessly <em>Simple</em></h2>
+      <p class="bf-excerpt">True luxury has never been about accumulation. The world's finest interiors share a quality that is paradoxically difficult to achieve: the feeling that everything is exactly right, and nothing more is needed. We explore the philosophy of restraint.</p>
+      <span class="btn-ghost">Read the Full Story</span>
+    </div>
+  </a>
+</section>
+
+<!-- FILTERS -->
+<section class="blog-main">
+  <div class="bm-filters reveal">
+    <button class="filter-btn active" data-filter="all">All Articles</button>
+    <button class="filter-btn" data-filter="philosophy">Philosophy</button>
+    <button class="filter-btn" data-filter="trends">Trends</button>
+    <button class="filter-btn" data-filter="materials">Materials</button>
+    <button class="filter-btn" data-filter="projects">Behind the Project</button>
+    <button class="filter-btn" data-filter="tips">Tips & Advice</button>
+  </div>
+
+  <div class="blog-grid" id="blogGrid">
+    <a href="#" class="blog-card reveal" data-cat="philosophy">
+      <div class="bc-img"><img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=800" alt="Art of Negative Space" loading="lazy"></div>
+      <div class="bc-content">
+        <div class="bc-meta"><span class="bc-cat">Philosophy</span><span class="bc-date">Feb 28, 2025</span></div>
+        <h3 class="bc-title">The Art of Negative Space in Luxury Interiors</h3>
+        <p class="bc-excerpt">How emptiness creates presence, and why the most powerful rooms are defined by what they leave out.</p>
+        <span class="bc-read">6 min read</span>
+      </div>
+    </a>
+    <a href="#" class="blog-card reveal" data-cat="materials" style="transition-delay:.08s">
+      <div class="bc-img"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=800" alt="Natural Materials" loading="lazy"></div>
+      <div class="bc-content">
+        <div class="bc-meta"><span class="bc-cat">Materials</span><span class="bc-date">Feb 14, 2025</span></div>
+        <h3 class="bc-title">The Return of Natural Stone: Travertine, Limestone & Onyx</h3>
+        <p class="bc-excerpt">Ancient materials reimagined for contemporary living — why natural stone is having its most sophisticated moment yet.</p>
+        <span class="bc-read">5 min read</span>
+      </div>
+    </a>
+    <a href="#" class="blog-card reveal" data-cat="trends" style="transition-delay:.16s">
+      <div class="bc-img"><img src="https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?q=80&w=800" alt="Color Trends" loading="lazy"></div>
+      <div class="bc-content">
+        <div class="bc-meta"><span class="bc-cat">Trends</span><span class="bc-date">Jan 30, 2025</span></div>
+        <h3 class="bc-title">The 2025 Palette: Warm Neutrals, Deep Earth & Quiet Gold</h3>
+        <p class="bc-excerpt">This year's most compelling interior colours share a quiet confidence — grounded, warm, and endlessly livable.</p>
+        <span class="bc-read">4 min read</span>
+      </div>
+    </a>
+    <a href="#" class="blog-card reveal" data-cat="projects">
+      <div class="bc-img"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=800" alt="Behind Villa Serenity" loading="lazy"></div>
+      <div class="bc-content">
+        <div class="bc-meta"><span class="bc-cat">Behind the Project</span><span class="bc-date">Jan 18, 2025</span></div>
+        <h3 class="bc-title">Behind the Design: The Making of Villa Serenity</h3>
+        <p class="bc-excerpt">Eight months of collaboration, 1,200 square metres of transformation, and one family's vision brought to life.</p>
+        <span class="bc-read">10 min read</span>
+      </div>
+    </a>
+    <a href="#" class="blog-card reveal" data-cat="tips" style="transition-delay:.08s">
+      <div class="bc-img"><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=800" alt="Lighting Tips" loading="lazy"></div>
+      <div class="bc-content">
+        <div class="bc-meta"><span class="bc-cat">Tips & Advice</span><span class="bc-date">Jan 5, 2025</span></div>
+        <h3 class="bc-title">The Three Layers of Light Every Luxury Home Needs</h3>
+        <p class="bc-excerpt">Ambient, task, and accent lighting — and why getting the hierarchy right changes everything about how a room feels.</p>
+        <span class="bc-read">7 min read</span>
+      </div>
+    </a>
+    <a href="#" class="blog-card reveal" data-cat="philosophy" style="transition-delay:.16s">
+      <div class="bc-img"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800" alt="Biophilic Design" loading="lazy"></div>
+      <div class="bc-content">
+        <div class="bc-meta"><span class="bc-cat">Philosophy</span><span class="bc-date">Dec 20, 2024</span></div>
+        <h3 class="bc-title">Biophilic Design: Bringing the Natural World Indoors</h3>
+        <p class="bc-excerpt">How the most sophisticated interiors are now using nature — its patterns, textures, and rhythms — to create profound wellbeing.</p>
+        <span class="bc-read">6 min read</span>
+      </div>
+    </a>
+    <a href="#" class="blog-card reveal" data-cat="materials">
+      <div class="bc-img"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=800" alt="Bespoke Furniture" loading="lazy"></div>
+      <div class="bc-content">
+        <div class="bc-meta"><span class="bc-cat">Materials</span><span class="bc-date">Dec 8, 2024</span></div>
+        <h3 class="bc-title">Why Bespoke Furniture Will Always Outperform Off-the-Shelf</h3>
+        <p class="bc-excerpt">The case for investing in made-to-measure — from proportion and quality to the irreplaceable value of something made just for you.</p>
+        <span class="bc-read">5 min read</span>
+      </div>
+    </a>
+    <a href="#" class="blog-card reveal" data-cat="trends" style="transition-delay:.08s">
+      <div class="bc-img"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=800" alt="Hotel Design" loading="lazy"></div>
+      <div class="bc-content">
+        <div class="bc-meta"><span class="bc-cat">Trends</span><span class="bc-date">Nov 25, 2024</span></div>
+        <h3 class="bc-title">Hotel-Inspired Design: Bringing Resort Luxury Home</h3>
+        <p class="bc-excerpt">The most desirable private residences increasingly borrow from the best of hospitality design — and here's how to do it well.</p>
+        <span class="bc-read">6 min read</span>
+      </div>
+    </a>
+    <a href="#" class="blog-card reveal" data-cat="tips" style="transition-delay:.16s">
+      <div class="bc-img"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?q=80&w=800" alt="Renovation Tips" loading="lazy"></div>
+      <div class="bc-content">
+        <div class="bc-meta"><span class="bc-cat">Tips & Advice</span><span class="bc-date">Nov 10, 2024</span></div>
+        <h3 class="bc-title">10 Things to Decide Before Your Renovation Begins</h3>
+        <p class="bc-excerpt">The decisions you make before the first hammer falls will determine everything. Here is what to resolve before work starts.</p>
+        <span class="bc-read">8 min read</span>
+      </div>
+    </a>
+  </div>
+
+  <div class="bm-load-more reveal">
+    <button class="btn-outline">Load More Articles</button>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="blog-newsletter reveal">
+  <div class="bn-inner">
+    <p class="section-label">Stay Inspired</p>
+    <h2 class="bn-headline">The Maison <em>Edit</em></h2>
+    <p class="bn-sub">Monthly inspiration — design ideas, material discoveries, and behind-the-scenes stories from our studio. Never too frequent, always worth reading.</p>
+    <div class="bn-form">
+      <input type="email" placeholder="your@email.com" class="bn-input">
+      <button class="btn-primary">Subscribe</button>
+    </div>
+    <p class="bn-small">We respect your inbox. Unsubscribe anytime.</p>
+  </div>
+</section>
+
+<footer id="mainFooter"></footer>
+<script src="../js/global-pages.js"></script>
+<script src="../js/blog.js"></script>
+</body>
+</html>

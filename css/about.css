@@ -1,0 +1,80 @@
+/* ══ ABOUT PAGE ══ */
+.about-intro { padding:120px var(--pad); background:var(--dark); }
+.ai-grid { display:grid; grid-template-columns:1fr 1fr; gap:80px; }
+.ai-headline { font-family:var(--serif); font-size:clamp(2.2rem,4vw,3.6rem); font-weight:300; line-height:1.1; color:var(--white); }
+.ai-headline em { font-style:italic; color:var(--gold); }
+.ai-body { font-family:var(--sans); font-weight:200; font-size:.88rem; line-height:1.95; color:var(--sand); }
+
+.about-founder { padding:120px var(--pad); background:var(--black); }
+.af-grid { display:grid; grid-template-columns:1fr 1fr; gap:100px; align-items:center; }
+.af-img { position:relative; aspect-ratio:3/4; overflow:hidden; }
+.af-img img { width:100%; height:100%; object-fit:cover; }
+.af-img-frame { position:absolute; bottom:-20px; right:-20px; width:120px; height:120px; border:1px solid var(--gold); pointer-events:none; }
+.af-name { font-family:var(--serif); font-size:2.6rem; font-weight:300; color:var(--white); margin-bottom:6px; }
+.af-role { font-family:var(--sans); font-weight:200; font-size:.68rem; letter-spacing:.28em; text-transform:uppercase; color:var(--gold); margin-bottom:32px; }
+.af-quote { font-family:var(--serif); font-style:italic; font-size:1.25rem; font-weight:300; color:var(--cream); line-height:1.65; border-left:2px solid var(--gold); padding-left:24px; margin-bottom:28px; }
+.af-body { font-family:var(--sans); font-weight:200; font-size:.88rem; line-height:1.95; color:var(--sand); }
+.af-signature { font-family:var(--serif); font-style:italic; font-size:1.8rem; color:var(--gold); margin-top:28px; }
+
+.about-values { padding:120px var(--pad); background:var(--charcoal); }
+.av-header { margin-bottom:64px; }
+.av-headline { font-family:var(--serif); font-size:clamp(2rem,3.5vw,3.2rem); font-weight:300; line-height:1.1; color:var(--white); max-width:600px; }
+.av-headline em { font-style:italic; color:var(--gold); }
+.av-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:2px; }
+.av-card { background:var(--dark); padding:44px 32px; border-top:2px solid transparent; transition:border-color .4s,background .4s; }
+.av-card:hover { border-color:var(--gold); background:var(--warm); }
+.av-num { font-family:var(--serif); font-size:2.4rem; font-weight:300; color:rgba(201,169,110,.2); display:block; margin-bottom:20px; transition:color .4s; }
+.av-card:hover .av-num { color:var(--gold); }
+.av-title { font-family:var(--serif); font-size:1.4rem; font-weight:300; color:var(--cream); margin-bottom:14px; }
+.av-desc { font-family:var(--sans); font-weight:200; font-size:.8rem; line-height:1.9; color:var(--stone); }
+
+.about-team { padding:120px var(--pad); background:var(--dark); }
+.at-header { margin-bottom:64px; }
+.at-headline { font-family:var(--serif); font-size:clamp(2.2rem,4vw,3.6rem); font-weight:300; line-height:1.1; color:var(--white); }
+.at-headline em { font-style:italic; color:var(--gold); }
+.at-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; }
+.at-card { cursor:none; }
+.at-img { aspect-ratio:3/4; overflow:hidden; margin-bottom:18px; }
+.at-img img { width:100%; height:100%; object-fit:cover; filter:grayscale(30%); transition:filter .5s,transform .6s var(--ease-out); }
+.at-card:hover .at-img img { filter:grayscale(0); transform:scale(1.04); }
+.at-name { font-family:var(--serif); font-size:1.2rem; font-weight:300; color:var(--cream); margin-bottom:5px; }
+.at-role { font-family:var(--sans); font-weight:200; font-size:.66rem; letter-spacing:.2em; text-transform:uppercase; color:var(--stone); }
+
+.about-stats { padding:100px var(--pad); background:var(--black); }
+.as-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:2px; }
+.as-item { padding:44px 32px; border-left:1px solid rgba(201,169,110,.15); }
+.as-num { font-family:var(--serif); font-size:clamp(3rem,5vw,5.5rem); font-weight:300; color:var(--white); line-height:1; }
+.as-num span { color:var(--gold); }
+.as-label { font-family:var(--sans); font-weight:200; font-size:.68rem; letter-spacing:.25em; text-transform:uppercase; color:var(--stone); margin-top:8px; }
+
+.about-awards { padding:120px var(--pad); background:var(--charcoal); }
+.aaw-header { margin-bottom:60px; }
+.aaw-headline { font-family:var(--serif); font-size:clamp(2.2rem,4vw,3.6rem); font-weight:300; color:var(--white); }
+.aaw-headline em { font-style:italic; color:var(--gold); }
+.aaw-list { display:flex; flex-direction:column; gap:0; }
+.aaw-item { display:grid; grid-template-columns:100px 1fr 60px; align-items:center; gap:28px; padding:28px 0; border-bottom:1px solid rgba(201,169,110,.1); transition:background .3s; }
+.aaw-item:first-child { border-top:1px solid rgba(201,169,110,.1); }
+.aaw-item:hover { background:rgba(201,169,110,.03); }
+.aaw-year { font-family:var(--serif); font-size:1.8rem; font-weight:300; color:var(--gold); }
+.aaw-award { font-family:var(--serif); font-size:1.2rem; font-weight:300; color:var(--cream); margin-bottom:4px; }
+.aaw-cat { font-family:var(--sans); font-weight:200; font-size:.66rem; letter-spacing:.18em; text-transform:uppercase; color:var(--stone); }
+.aaw-line { width:100%; height:1px; background:var(--gold); opacity:0; transition:opacity .4s; }
+.aaw-item:hover .aaw-line { opacity:1; }
+
+.about-cta { position:relative; padding:140px var(--pad); text-align:center; overflow:hidden; }
+.acta-bg { position:absolute; inset:0; background:url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1400') center/cover; filter:brightness(.2); }
+.acta-content { position:relative; z-index:2; }
+.acta-headline { font-family:var(--serif); font-size:clamp(2.4rem,5vw,5rem); font-weight:300; color:var(--white); margin-bottom:44px; }
+.acta-headline em { font-style:italic; color:var(--gold); }
+
+@media(max-width:1100px){
+  .ai-grid,.af-grid { grid-template-columns:1fr; gap:52px; }
+  .av-grid { grid-template-columns:1fr 1fr; }
+  .at-grid { grid-template-columns:1fr 1fr; }
+  .as-grid { grid-template-columns:1fr 1fr; }
+  .aaw-item { grid-template-columns:80px 1fr; }
+  .aaw-line { display:none; }
+}
+@media(max-width:640px){
+  .av-grid,.at-grid,.as-grid { grid-template-columns:1fr; }
+}

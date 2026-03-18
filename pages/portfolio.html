@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Portfolio — MAISON Design Studio</title>
+<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="../css/portfolio.css">
+</head>
+<body>
+<div id="loader"><div class="loader-inner"><div class="loader-logo">Maison</div><div class="loader-bar-wrap"><div class="loader-bar" id="loaderBar"></div></div><div class="loader-num" id="loaderNum">0%</div></div></div>
+<div id="cursor"></div><div id="cursor-ring"></div>
+<div class="mobile-nav" id="mobileNav"></div>
+<header id="mainHeader"></header>
+
+<div class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=1992')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <p class="page-hero-eyebrow">Our Work</p>
+    <h1 class="page-hero-title">
+      <span class="line"><span>A Portfolio</span></span>
+      <span class="line"><span>of <em>Exceptional</em></span></span>
+      <span class="line"><span>Spaces</span></span>
+    </h1>
+  </div>
+</div>
+
+<div class="marquee-strip"><div class="marquee-inner" id="marqueeInner"></div></div>
+
+<!-- FILTERS + GRID -->
+<section class="port-main">
+  <div class="port-filters reveal">
+    <button class="filter-btn active" data-filter="all">All Projects</button>
+    <button class="filter-btn" data-filter="residential">Residential</button>
+    <button class="filter-btn" data-filter="commercial">Commercial</button>
+    <button class="filter-btn" data-filter="hospitality">Hospitality</button>
+    <button class="filter-btn" data-filter="villa">Villas</button>
+    <button class="filter-btn" data-filter="office">Offices</button>
+    <div class="port-count"><span id="portCount">12</span> Projects</div>
+  </div>
+
+  <div class="port-grid" id="portGrid">
+    <a href="../pages/project.html" class="port-item" data-cat="villa">
+      <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=1400" alt="Villa Serenity" loading="lazy">
+      <div class="port-overlay">
+        <div class="port-cat">Villa</div>
+        <h3 class="port-name">Villa Serenity</h3>
+        <p class="port-loc">Palm Jumeirah, Dubai</p>
+        <span class="port-year">2024</span>
+      </div>
+      <div class="port-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div>
+    </a>
+    <a href="../pages/project.html" class="port-item" data-cat="residential">
+      <img src="https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?q=80&w=1400" alt="Sky Penthouse" loading="lazy">
+      <div class="port-overlay"><div class="port-cat">Residential</div><h3 class="port-name">Sky Penthouse</h3><p class="port-loc">Downtown Dubai</p><span class="port-year">2024</span></div>
+      <div class="port-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div>
+    </a>
+    <a href="../pages/project.html" class="port-item" data-cat="commercial">
+      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1400" alt="The Atelier" loading="lazy">
+      <div class="port-overlay"><div class="port-cat">Commercial</div><h3 class="port-name">The Atelier Office</h3><p class="port-loc">DIFC, Dubai</p><span class="port-year">2023</span></div>
+      <div class="port-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div>
+    </a>
+    <a href="../pages/project.html" class="port-item" data-cat="hospitality">
+      <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=1400" alt="Boutique Suite" loading="lazy">
+      <div class="port-overlay"><div class="port-cat">Hospitality</div><h3 class="port-name">Al Raha Boutique Hotel</h3><p class="port-loc">Muscat, Oman</p><span class="port-year">2023</span></div>
+      <div class="port-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div>
+    </a>
+    <a href="../pages/project.html" class="port-item" data-cat="residential">
+      <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1400" alt="Desert Haven" loading="lazy">
+      <div class="port-overlay"><div class="port-cat">Residential</div><h3 class="port-name">Desert Haven</h3><p class="port-loc">Al Ain</p><span class="port-year">2023</span></div>
+      <div class="port-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div>
+    </a>
+    <a href="../pages/project.html" class="port-item" data-cat="villa">
+      <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=1400" alt="Villa Lumière" loading="lazy">
+      <div class="port-overlay"><div class="port-cat">Villa</div><h3 class="port-name">Villa Lumière</h3><p class="port-loc">Emirates Hills</p><span class="port-year">2022</span></div>
+      <div class="port-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div>
+    </a>
+    <a href="../pages/project.html" class="port-item" data-cat="office">
+      <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=1400" alt="Concept Store" loading="lazy">
+      <div class="port-overlay"><div class="port-cat">Office</div><h3 class="port-name">Farouk Capital HQ</h3><p class="port-loc">Abu Dhabi</p><span class="port-year">2022</span></div>
+      <div class="port-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div>
+    </a>
+    <a href="../pages/project.html" class="port-item" data-cat="hospitality">
+      <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?q=80&w=1400" alt="Rooftop Lounge" loading="lazy">
+      <div class="port-overlay"><div class="port-cat">Hospitality</div><h3 class="port-name">Altitude Rooftop Lounge</h3><p class="port-loc">Riyadh, KSA</p><span class="port-year">2022</span></div>
+      <div class="port-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div>
+    </a>
+    <a href="../pages/project.html" class="port-item" data-cat="residential">
+      <img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?q=80&w=1400" alt="Madinat Villa" loading="lazy">
+      <div class="port-overlay"><div class="port-cat">Residential</div><h3 class="port-name">Madinat Villa</h3><p class="port-loc">Jumeirah, Dubai</p><span class="port-year">2021</span></div>
+      <div class="port-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div>
+    </a>
+    <a href="../pages/project.html" class="port-item" data-cat="commercial">
+      <img src="https://images.unsplash.com/photo-1604754742629-3e0498a4ee23?q=80&w=1400" alt="Luxury Spa" loading="lazy">
+      <div class="port-overlay"><div class="port-cat">Commercial</div><h3 class="port-name">Noor Wellness Spa</h3><p class="port-loc">Dubai Marina</p><span class="port-year">2021</span></div>
+      <div class="port-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div>
+    </a>
+    <a href="../pages/project.html" class="port-item" data-cat="villa">
+      <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1400" alt="Coastal Villa" loading="lazy">
+      <div class="port-overlay"><div class="port-cat">Villa</div><h3 class="port-name">Coastal Retreat</h3><p class="port-loc">Ras Al Khaimah</p><span class="port-year">2020</span></div>
+      <div class="port-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div>
+    </a>
+    <a href="../pages/project.html" class="port-item" data-cat="office">
+      <img src="https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2?q=80&w=1400" alt="Creative Studio" loading="lazy">
+      <div class="port-overlay"><div class="port-cat">Office</div><h3 class="port-name">Catalyst Creative Studio</h3><p class="port-loc">Dubai Design District</p><span class="port-year">2020</span></div>
+      <div class="port-link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></div>
+    </a>
+  </div>
+</section>
+
+<footer id="mainFooter"></footer>
+<script src="../js/global-pages.js"></script>
+<script src="../js/portfolio.js"></script>
+</body>
+</html>
